@@ -30,6 +30,6 @@ Key Business Questions
 
 ## Dashboard
 - Tableau Public: [View Dashboard](https://public.tableau.com/app/profile/jista.george/viz/ECommerceSalesCustomerInsights/Dashboard1)
-- Screenshot: ![Dashboard](images/E‑Commerce Sales & Customer Insights Dashboard.png)
+- Screenshot: ![Dashboard](images/ecommerce_dashboard.png)
 
 
